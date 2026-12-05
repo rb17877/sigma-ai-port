@@ -1,0 +1,23 @@
+{
+  "name": "sigma-ai-chat",
+  "version": "1.0.0",
+  "description": "Sigma AI Chat Debian Desktop Wrapper",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --linux deb"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.sigmabrowser.chat.debian",
+    "productName": "Sigma AI Chat",
+    "linux": {
+      "target": ["deb"],
+      "category": "Network",
+      "maintainer": "kullanici <mail@ornek.com>"
+    }
+  }
+}
